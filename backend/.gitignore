@@ -1,0 +1,17 @@
+# ignore all node_modules everywhere
+node_modules/
+**/node_modules/
+
+# environment files
+.env
+**/.env
+
+# build folders
+build/
+dist/
+
+# logs
+*.log
+
+# vscode
+.vscode/
